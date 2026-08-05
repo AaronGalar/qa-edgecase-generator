@@ -1,0 +1,47 @@
+[
+  {
+    "dni_valido": "58168848P",
+    "dni_invalido": "93803829F",
+    "nombre_edge_case": "' OR '1'='1' --",
+    "email_valido": "test.qa+613@gmail.com",
+    "email_invalido": "usuario_sin_arroba.com",
+    "fecha_nacimiento_bisiesta": "2020-02-29",
+    "telefono_espanol": "+34614995852"
+  },
+  {
+    "dni_valido": "82018811Y",
+    "dni_invalido": "52677055Q",
+    "nombre_edge_case": "José-María con Ñ y tildes",
+    "email_valido": "test.qa+349@gmail.com",
+    "email_invalido": "usuario_sin_arroba.com",
+    "fecha_nacimiento_bisiesta": "2024-02-29",
+    "telefono_espanol": "+34690157659"
+  },
+  {
+    "dni_valido": "26560209Q",
+    "dni_invalido": "11779506N",
+    "nombre_edge_case": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "email_valido": "test.qa+290@gmail.com",
+    "email_invalido": "usuario_sin_arroba.com",
+    "fecha_nacimiento_bisiesta": "2024-02-29",
+    "telefono_espanol": "+34623158219"
+  },
+  {
+    "dni_valido": "10291328R",
+    "dni_invalido": "42385748J",
+    "nombre_edge_case": "' OR '1'='1' --",
+    "email_valido": "test.qa+842@gmail.com",
+    "email_invalido": "usuario_sin_arroba.com",
+    "fecha_nacimiento_bisiesta": "2004-02-29",
+    "telefono_espanol": "+34633488338"
+  },
+  {
+    "dni_valido": "45063045L",
+    "dni_invalido": "92386129S",
+    "nombre_edge_case": "' OR '1'='1' --",
+    "email_valido": "test.qa+556@gmail.com",
+    "email_invalido": "usuario_sin_arroba.com",
+    "fecha_nacimiento_bisiesta": "1996-02-29",
+    "telefono_espanol": "+34618398689"
+  }
+]
